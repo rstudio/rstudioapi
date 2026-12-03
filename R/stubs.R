@@ -230,6 +230,9 @@ sourceMarkers <- function(name, markers, basePath = NULL,
 #' @param moveCursor Boolean; should the cursor be moved to the requested
 #'   (`line`, `column`) position? Set this to `FALSE` to preserve the existing
 #'   cursor position in the document.
+#'
+#' @return On RStudio 2022.07 and later, the document ID as a character string
+#'   when available. Older versions may return `NULL`.
 #'   
 #' @note The \code{navigateToFile} function was added in version 0.99.719 of
 #'   RStudio.
