@@ -24,6 +24,10 @@ navigateToFile(
 (\code{line}, \code{column}) position? Set this to \code{FALSE} to preserve the existing
 cursor position in the document.}
 }
+\value{
+On RStudio 2022.07 and later, the document ID as a character string
+when available. Older versions may return \code{NULL}.
+}
 \description{
 Open a file in RStudio, optionally at a specified location.
 }
