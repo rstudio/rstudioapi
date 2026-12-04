@@ -28,11 +28,19 @@ readPreference <- function(name, default) {
 #' 
 #' 
 #' @param name The name of the preference.
-#' @param value The value of the preference.
+#' @param value The value of the preference, such as a logical scalar or a
+#'   named list. When updating an existing preference, use the same JSON type
+#'   as its stored value. For example, update a preference stored as a named
+#'   list with another named list.
 #' @note The \code{writePreference} function was added in version 1.1.67 of
 #' RStudio.
 #' @seealso \code{\link{writeRStudioPreference}}, which changes RStudio IDE
 #' preferences.
+#' @examples
+#' \dontrun{
+#' rstudioapi::writePreference("example.enabled", TRUE)
+#' rstudioapi::writePreference("example.options", list(enabled = TRUE))
+#' }
 #' @export writePreference
 writePreference <- function(name, value) {
   callFun("writePreference", name, value)
