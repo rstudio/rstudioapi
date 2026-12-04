@@ -9,7 +9,10 @@ writePreference(name, value)
 \arguments{
 \item{name}{The name of the preference.}
 
-\item{value}{The value of the preference.}
+\item{value}{The value of the preference, such as a logical scalar or a
+named list. When updating an existing preference, use the same JSON type
+as its stored value. For example, update a preference stored as a named
+list with another named list.}
 }
 \description{
 Writes a user preference, useful to remember preferences across different R
@@ -18,6 +21,12 @@ sessions for the same user.
 \note{
 The \code{writePreference} function was added in version 1.1.67 of
 RStudio.
+}
+\examples{
+\dontrun{
+rstudioapi::writePreference("example.enabled", TRUE)
+rstudioapi::writePreference("example.options", list(enabled = TRUE))
+}
 }
 \seealso{
 \code{\link{writeRStudioPreference}}, which changes RStudio IDE
