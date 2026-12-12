@@ -5,7 +5,7 @@
 \alias{verifyAvailable}
 \title{Check if RStudio is running}
 \usage{
-isAvailable(version_needed = NULL, child_ok = FALSE)
+isAvailable(version_needed = NULL, child_ok = FALSE, warn_on_error = FALSE)
 
 verifyAvailable(version_needed = NULL)
 }
@@ -17,6 +17,9 @@ that RStudio is at least that version.}
 the main RStudio session? This can be useful for e.g. RStudio Jobs, where
 you'd like to communicate back with the main R session from a child process
 through \code{rstudioapi}.}
+
+\item{warn_on_error}{Logical. Return \code{FALSE} and warn when the availability
+check encounters an error. Defaults to \code{FALSE}, which propagates the error.}
 }
 \value{
 \code{isAvailable} a boolean; \code{verifyAvailable} an error message
