@@ -1,3 +1,33 @@
+test_that("isAvailable() can warn when the availability check fails", {
+  local_edition(3)
+  local_mocked_bindings(
+    isJob = function() TRUE,
+    callRemote = function(call, frame) stop("no remote connection")
+  )
+
+  expect_error(isAvailable(child_ok = TRUE), "no remote connection")
+  expect_warning(
+    available <- isAvailable(child_ok = TRUE, warn_on_error = TRUE),
+    "no remote connection"
+  )
+  expect_false(available)
+})
+
+test_that("isAvailable() forwards only remote availability arguments", {
+  local_edition(3)
+  local_mocked_bindings(
+    isJob = function() TRUE,
+    callRemote = function(call, frame) {
+      args <- lapply(as.list(call)[-1L], eval, envir = frame)
+      expect_identical(args, list(version_needed = "2026.01", child_ok = TRUE))
+      TRUE
+    }
+  )
+
+  expect_true(isAvailable("2026.01", TRUE, warn_on_error = FALSE))
+  expect_true(isAvailable("2026.01", TRUE, warn_on_error = TRUE))
+})
+
 test_that("getMode() prefers the fast '.rs.isDesktop()' helper when available", {
   local_edition(3)
 

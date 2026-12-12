@@ -12,6 +12,9 @@
 #'   you'd like to communicate back with the main R session from a child process
 #'   through \code{rstudioapi}.
 #'
+#' @param warn_on_error Logical. Return `FALSE` and warn when the availability
+#'   check encounters an error. Defaults to `FALSE`, which propagates the error.
+#'
 #' @return \code{isAvailable} a boolean; \code{verifyAvailable} an error message
 #'   if RStudio is not running
 #'
@@ -21,10 +24,23 @@
 #' \dontrun{rstudioapi::verifyAvailable()}
 #'
 #' @export
-isAvailable <- function(version_needed = NULL, child_ok = FALSE) {
+isAvailable <- function(version_needed = NULL, child_ok = FALSE, warn_on_error = FALSE) {
 
-  if (child_ok && isJob())
-    return(callRemote(sys.call(), parent.frame()))
+  if (warn_on_error) {
+    return(tryCatch(
+      isAvailable(version_needed, child_ok),
+      error = function(cnd) {
+        warning(conditionMessage(cnd), call. = FALSE)
+        FALSE
+      }
+    ))
+  }
+
+  if (child_ok && isJob()) {
+    request <- match.call()
+    request$warn_on_error <- NULL
+    return(callRemote(request, parent.frame()))
+  }
 
   identical(.Platform$GUI, "RStudio") && version_ok(version_needed)
 

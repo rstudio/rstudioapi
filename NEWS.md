@@ -1,5 +1,8 @@
 # rstudioapi (development version)
 
+* `isAvailable()` can warn and return `FALSE` when an availability check fails
+  if `warn_on_error = TRUE` (#318).
+
 * `documentPath()` now returns `NULL` for a document that has not yet been
   saved, rather than failing with an error. (#336)
 
