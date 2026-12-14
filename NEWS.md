@@ -1,5 +1,7 @@
 # rstudioapi (development version)
 
+* `navigateToFile()` reports an error for directory paths and directs users to `filesPaneNavigate()` (#321).
+
 * `documentPath()` now returns `NULL` for a document that has not yet been
   saved, rather than failing with an error. (#336)
 
