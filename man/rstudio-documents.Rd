@@ -145,7 +145,8 @@ The \code{documentSave} and \code{documentSaveAll} functions were added
 with version 1.1.287 of RStudio.
 
 The \code{documentId} and \code{documentPath} functions were added with
-version 1.4.843 of RStudio.
+version 1.4.843 of RStudio. \code{documentPath} returns \code{NULL} if the
+document has not yet been saved, or if no document is open.
 
 The \code{documentNew} function was introduced in RStudio 1.2.640.
 

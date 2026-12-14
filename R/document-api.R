@@ -79,7 +79,8 @@
 #' with version 1.1.287 of RStudio.
 #'
 #' The \code{documentId} and \code{documentPath} functions were added with
-#' version 1.4.843 of RStudio.
+#' version 1.4.843 of RStudio. \code{documentPath} returns \code{NULL} if the
+#' document has not yet been saved, or if no document is open.
 #'
 #' @name rstudio-documents
 NULL
@@ -165,6 +166,13 @@ documentId <- function(allowConsole = TRUE) {
 #' @export
 documentPath <- function(id = NULL) {
   path <- callFun("documentPath", id = id)
+
+  # path is NULL if the document has not been saved,
+  # or if there is no open document
+  if (is.null(path))
+    return(path)
+
+  # ... otherwise path is UTF-8 encoded
   Encoding(path) <- "UTF-8"
   path
 }
