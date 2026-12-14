@@ -3,6 +3,7 @@
 ^\.github$
 ^\.Rproj\.user$
 ^\.travis\.yml$
+^\.worktrees$
 ^_pkgdown\.yml$
 ^codecov\.yml$
 ^CRAN-SUBMISSION$

@@ -1,5 +1,8 @@
 # rstudioapi (development version)
 
+* `documentPath()` now returns `NULL` for a document that has not yet been
+  saved, rather than failing with an error. (#336)
+
 * `hasFun()` and `findFun()` now recognize `"jobRunScript"` as a name for
   RStudio's script job function (#313).
 
