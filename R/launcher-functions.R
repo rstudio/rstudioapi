@@ -383,11 +383,16 @@ launcherSubmitJob <- function(name,
 #' 
 #' @param container The container to be used for launched jobs.
 #' 
+#' @param queues Submission queues for the job, as in
+#'   \code{\link[=launcherSubmitJob]{launcherSubmitJob()}}. For example,
+#'   use \code{queues = "mpi"} to select the \code{mpi} partition on Slurm.
+#'
 #' @family job-launcher functionality
 #' @export
 launcherSubmitR <- function(script,
                             cluster = "Local",
-                            container = NULL)
+                            container = NULL,
+                            queues = NULL)
 {
   # don't proactively check for existence of the script; possible the supplied
   # path only resolves correctly in the job cluster
@@ -402,7 +407,8 @@ launcherSubmitR <- function(script,
                   container = container,
                   name = scriptFile,
                   tags = c(jobTag),
-                  applyConfigSettings = TRUE)
+                  applyConfigSettings = TRUE,
+                  queues = queues)
 }
 
 
