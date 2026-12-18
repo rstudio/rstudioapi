@@ -4,7 +4,7 @@
 \alias{launcherSubmitR}
 \title{Execute an R Script as a Workbench Job}
 \usage{
-launcherSubmitR(script, cluster = "Local", container = NULL)
+launcherSubmitR(script, cluster = "Local", container = NULL, queues = NULL)
 }
 \arguments{
 \item{script}{Fully qualified path of R script. Must be a path that is
@@ -14,6 +14,10 @@ Kubernetes).}
 \item{cluster}{The name of the cluster this job should be submitted to.}
 
 \item{container}{The container to be used for launched jobs.}
+
+\item{queues}{Submission queues for the job, as in
+\code{\link[=launcherSubmitJob]{launcherSubmitJob()}}. For example,
+use \code{queues = "mpi"} to select the \code{mpi} partition on Slurm.}
 }
 \description{
 Convenience function for running an R script as a Workbench job using
