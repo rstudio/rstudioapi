@@ -19,7 +19,7 @@ range.}
 \item{end}{A \code{\link{document_position}} indicating the end of the
 range.}
 
-\item{x}{An object coercable to \code{document_range}.}
+\item{x}{An object coercible to \code{document_range}.}
 }
 \value{
 An \code{list} with class \code{document_range} and fields:

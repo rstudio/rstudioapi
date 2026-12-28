@@ -84,7 +84,7 @@ showPrompt <- function(title, message, default = NULL, timeout = 60) {
 #' @param message A character vector with the contents to display in the main
 #'   dialog area.
 #'
-#' @param ok And optional character vector that overrides the caption for the
+#' @param ok An optional character vector that overrides the caption for the
 #'   OK button.
 #'
 #' @param cancel An optional character vector that overrides the caption for

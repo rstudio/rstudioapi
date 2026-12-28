@@ -17,7 +17,7 @@ createProjectTemplate(
 )
 }
 \arguments{
-\item{package}{The path to an package sources.}
+\item{package}{The path to a package's sources.}
 
 \item{binding}{The skeleton function to associate with this project
 template. This is the name of the function that will be used to initialize
@@ -44,7 +44,7 @@ the R folder of the generated project.}
 \item{overwrite}{Boolean; overwrite a pre-existing template file if one
 exists?}
 
-\item{edit}{Boolean; open the file for editting after creation?}
+\item{edit}{Boolean; open the file for editing after creation?}
 }
 \description{
 Create a project template. See

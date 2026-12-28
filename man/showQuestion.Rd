@@ -12,7 +12,7 @@ showQuestion(title, message, ok = NULL, cancel = NULL, timeout = 60)
 \item{message}{A character vector with the contents to display in the main
 dialog area.}
 
-\item{ok}{And optional character vector that overrides the caption for the
+\item{ok}{An optional character vector that overrides the caption for the
 OK button.}
 
 \item{cancel}{An optional character vector that overrides the caption for

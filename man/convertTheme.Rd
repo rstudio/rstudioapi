@@ -28,7 +28,7 @@ theme will be saved. If this value is \code{NULL}, no copy will be saved.\cr
 Default: \code{NULL}.}
 
 \item{apply}{Whether to immediately apply the newly added theme. This
-paramater cannot be set to \code{TRUE} if \code{add} is set to \code{FALSE}.
+parameter cannot be set to \code{TRUE} if \code{add} is set to \code{FALSE}.
 Setting this and \code{add} to \code{TRUE} has the same impact as running
 \code{{ rstudioapi::convertTheme(<themePath>, outputLocation =
 <convertedThemePath>); rstudioapi::addTheme(<convertedThemePath>);

@@ -37,6 +37,6 @@ message("Using ", spaces, " per tab.")
 \code{\link{readPreference}}, which can be used to read arbitrary
 user (non-RStudio) preferences set with \code{\link{writePreference}}.
 
-\code{link{writeRStudioPreference}}, which can be used to write internal
+\code{\link{writeRStudioPreference}}, which can be used to write internal
 RStudio IDE preferences.
 }
