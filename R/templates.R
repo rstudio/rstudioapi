@@ -5,7 +5,7 @@
 #' for more information.
 #' 
 #' 
-#' @param package The path to an package sources.
+#' @param package The path to a package's sources.
 #' @param binding The skeleton function to associate with this project
 #' template. This is the name of the function that will be used to initialize
 #' the project.
@@ -24,7 +24,7 @@
 #' the R folder of the generated project.
 #' @param overwrite Boolean; overwrite a pre-existing template file if one
 #' exists?
-#' @param edit Boolean; open the file for editting after creation?
+#' @param edit Boolean; open the file for editing after creation?
 #' @export createProjectTemplate
 createProjectTemplate <- function(package = ".",
                                   binding,

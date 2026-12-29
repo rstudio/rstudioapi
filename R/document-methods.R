@@ -7,7 +7,7 @@
 #' @aliases document_position is.document_position as.document_position
 #' @param row The row (using 1-based indexing).
 #' @param column The column (using 1-based indexing).
-#' @param x An object coercable to \code{document_position}.
+#' @param x An object coercible to \code{document_position}.
 #' @export document_position
 document_position <- function(row, column) {
   structure(c(row = as.numeric(row), column = as.numeric(column)),
@@ -64,7 +64,7 @@ print.document_position <- function(x, ...) {
 #' range.
 #' @param end A \code{\link{document_position}} indicating the end of the
 #' range.
-#' @param x An object coercable to \code{document_range}.
+#' @param x An object coercible to \code{document_range}.
 #' @return An \code{list} with class \code{document_range} and fields:
 #' 
 #' \tabular{ll}{ \code{start:}\tab The start position.\cr \code{end:}\tab The

@@ -17,7 +17,7 @@ navigateToFile(
 \item{line}{The line number where the cursor should be placed. When \code{-1L}
 (the default), the cursor will not be moved.}
 
-\item{column}{The column number where the cursour should be placed. When
+\item{column}{The column number where the cursor should be placed. When
 \code{-1L} (the default), the cursor will not be moved.}
 
 \item{moveCursor}{Boolean; should the cursor be moved to the requested

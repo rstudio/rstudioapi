@@ -39,7 +39,7 @@ result <- rstudioapi::terminalBuffer(termId)
 rstudioapi::terminalKill(termId)
 ```
 
-## Interative Terminal Scenario
+## Interactive Terminal Scenario
 
 Several concepts are important to understand to make full use of these functions.
 

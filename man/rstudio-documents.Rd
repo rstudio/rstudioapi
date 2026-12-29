@@ -89,7 +89,7 @@ Use these functions to interact with documents open in RStudio.
 }
 \details{
 \code{location} should be a (list of) \code{\link{document_position}} or
-\code{\link{document_range}} object(s), or numeric vectors coercable to
+\code{\link{document_range}} object(s), or numeric vectors coercible to
 such objects.
 
 To operate on the current selection in a document, call \code{insertText()}

@@ -17,7 +17,7 @@ as.document_position(x)
 
 \item{column}{The column (using 1-based indexing).}
 
-\item{x}{An object coercable to \code{document_position}.}
+\item{x}{An object coercible to \code{document_position}.}
 }
 \description{
 Creates a \code{document_position}, which can be used to indicate e.g. the

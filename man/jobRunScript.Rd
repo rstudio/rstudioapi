@@ -28,7 +28,7 @@ the filename of the script is used as the job name.}
 
 \item{exportEnv}{The name of the environment in which to export the R
 objects created by the job. Use \code{""} (the default) to skip export,
-\code{"R_GlobalEnv"}` to export to the global environment, or the name of an
+\code{"R_GlobalEnv"} to export to the global environment, or the name of an
 environment object to create an object with that name.}
 }
 \description{

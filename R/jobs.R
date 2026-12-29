@@ -25,7 +25,7 @@
 #' job ID that invoked it.
 #' 
 #' There are three special action names: \describe{ \item{stop}{If there is an
-#' action named \code{stop}, then the job will have a Stop button in in the
+#' action named \code{stop}, then the job will have a Stop button in the
 #' Jobs pane, and pressing that button will invoke the \code{stop} action.}
 #' \item{info}{If there is an action named \code{info}, then the job will have
 #' an informational link in the Background Jobs pane rather than an output display, 
@@ -173,7 +173,7 @@ jobAddOutput <- function(job, output, error = FALSE) {
 #' @param importEnv Whether to import the global environment into the job.
 #' @param exportEnv The name of the environment in which to export the R
 #' objects created by the job. Use \code{""} (the default) to skip export,
-#' \code{"R_GlobalEnv"}` to export to the global environment, or the name of an
+#' \code{"R_GlobalEnv"} to export to the global environment, or the name of an
 #' environment object to create an object with that name.
 #'
 #' @family jobs

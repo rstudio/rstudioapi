@@ -224,7 +224,7 @@ sourceMarkers <- function(name, markers, basePath = NULL,
 #' @param line The line number where the cursor should be placed. When `-1L`
 #'   (the default), the cursor will not be moved.
 #'   
-#' @param column The column number where the cursour should be placed. When
+#' @param column The column number where the cursor should be placed. When
 #'   `-1L` (the default), the cursor will not be moved.
 #'
 #' @param moveCursor Boolean; should the cursor be moved to the requested

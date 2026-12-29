@@ -49,7 +49,7 @@ invoke on the job; for example: \code{actions = list(stop = function(id) {
 job ID that invoked it.
 
 There are three special action names: \describe{ \item{stop}{If there is an
-action named \code{stop}, then the job will have a Stop button in in the
+action named \code{stop}, then the job will have a Stop button in the
 Jobs pane, and pressing that button will invoke the \code{stop} action.}
 \item{info}{If there is an action named \code{info}, then the job will have
 an informational link in the Background Jobs pane rather than an output display,
